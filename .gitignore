@@ -1,0 +1,6 @@
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Fichiers confidentiels
+.env
