@@ -45,3 +45,13 @@ Critères d'acceptation
 
 Estimation : 1 / 2 / 3 / 5 / 8 points      Priorité : Should
 Maquette liée :                              Assigné à :
+
+    Titre : Trier par durée
+En tant que qu'utilisateur, je veux trier les randonnées par durée afin de pouvoir m'organiser.
+
+Critères d'acceptation
+- Étant donné que je suis sur la page des randonnées, quand je clique sur le bouton filtrer puis durée, alors je dois voir les randonnées trier en fonction des durées dans l'ordre croissant ou decroissant.
+- …
+
+Estimation : 1 / 2 / 3 / 5 / 8 points      Priorité : Must / Should / Could
+Maquette liée :                              Assigné à :
