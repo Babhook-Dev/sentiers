@@ -4,10 +4,10 @@ Date : 01/12/2026
 Rédacteur : Muriel Govindaretty
 
 Présents :
-Josiane NATHALIE - Représentante du client (Association Rando), secrétaire
-Romain AMOILEOLE - Développeur Babhook Dev
-Yochann FAVRE PETIT MERMET - Développeur Babhook Dev
-Muriel GOVINDARETTY- Développeuse, secrétaire, Babhook Dev
+- Josiane NATHALIE - Représentante du client (Association Rando), secrétaire
+- Romain AMOILEOLE - Développeur Babhook Dev
+- Yochann FAVRE PETIT MERMET - Développeur Babhook Dev
+- Muriel GOVINDARETTY- Développeuse, secrétaire, Babhook Dev
 
 Objet de la réunion : Sprint 0 - Kick-off client
 
@@ -33,6 +33,6 @@ Objet de la réunion : Sprint 0 - Kick-off client
    - Le nombre de décideurs et de membres pouvant modifier le site est encore incertain. Dans l’idéal, le site devrait pouvoir être mis à jour par un ou plusieurs membres de l’association.
 
 4. Prochaine étape et date
-   01/12/2026 Compte rendu envoyé au client
-   Date unknown : Récupérer toutes les données nécessaires avec le client
-   03/12/2026 Cahier des charges rédigé et envoyé au client
+  - 01/12/2026 Compte rendu envoyé au client
+  - Date unknown : Récupérer toutes les données nécessaires avec le client
+  - 03/12/2026 Cahier des charges rédigé et envoyé au client
