@@ -20,6 +20,67 @@ pour dimanche, dans des conditions météorologiques favorables.
 | Irritants  | 1/ Difficulté à identifier rapidement les secteurs de l'île bénéficiant d'une météo favorable.  | 2/ Informations dispersées sur plusieurs sites et manque de filtres adaptés à ses critères.  | 3/ Absence d'un outil permettant de comparer facilement plusieurs itinéraires.  | 4/ Obligation de consulter plusieurs sources pour vérifier la météo, les fermetures de sentiers et les accès. Informations parfois obsolètes.  | 5/ Nécessité de télécharger et de sauvegarder manuellement les informations et le tracé GPS pour anticiper l'absence de réseau.  |
 | Opportunités pour notre produit | 1/ Intégrer une carte météorologique permettant d'identifier les secteurs favorables à la randonnée. | 2/ Centraliser les itinéraires et proposer des filtres par distance, dénivelé, difficulté et secteur géographique. | 3/ Permettre de comparer plusieurs itinéraires selon leurs caractéristiques.  | 4/ Centraliser les informations météorologiques, les fermetures de sentiers, les accès et les stationnements, avec une date de mise à jour. | 5/ Permettre le téléchargement des fichiers GPX et la consultation des fiches de randonnée hors connexion. |
 
+
+# Parcours utilisateur (fait par Romain)  
+
+## Persona sélectionné  
+
+Marie, 65 ans, débutante en randonnée, qui souhaite découvrir les beaux paysages de l'île en toute sécurité.   
+
+## Objectif   
+
+Trouver une randonnée adaptée à son niveau, consulter les informations du parcours hors ligne et vérifier l'état des sentiers avant de partir.   
+
+## Parcours utilisateur actuel    
+
+|               | Étape 1 : déclencheur | Étape 2 : recherche | Étape 3 : comparaison | Étape 4 : vérfication | Étape 5 : résultat |
+| ------------- | --------------------- | ------------------- | --------------------- | --------------------- | ------------------ |
+| Ce qu'il fait |  
+
+1/ Decide de decouvrir une randonnée.  
+2/ Recherche des sentiers sur internet.  
+3/ Compare les parcours selon la difficulté et la durée.  
+4/ Verifie l'etat du sentier et telecharge le parcours.  
+5/ Part en randonnée avec les information nécessaires.  
+
+| Où (outil, lieu) |  
+1/ Chez elle, sur son telephone.  
+2/ Google, sites de randonée.  
+3/ Sites internet et application de randonnée.  
+4/ Application mobile, site de l'ONF.  
+5/ Sur le sentier, avec son telephone.  
+
+| Ce qu'il pense |  
+1/ "J'aimerais decouvrir de beaux paysage."  
+2/ "Ou trouver des randonnées aux debutants?"  
+3/ "Est-ce que cette randonnée n'est pas trop difficile pour moi ?"  
+4/ "Le santier est-il ouvert et puis-je consulter le parcours sans reseau ?"  
+5/ Je vais pouvoir profiter de ma randonnée e ntoute tranquilité"  
+
+| Ce qu'il ressent (😀 😐 😟) |  
+1/ Entousiaste  
+2/ Curieuse mais hésitante  
+3/ Inquite  
+4/ Rassurée si les information sont claires  
+5/ Heureuse et satifaite  
+
+| Irritants |  
+1/ Ne sait pas par où commencer.  
+2/ Informations difficiles à trouver.  
+3/ Difficulté à comprendre les niveaux de difficulté.  
+4/ Informations parfois indisponibles hors ligne ou difficiles à lire.  
+5/ Peur de se perdre ou de rencontrer un danger.  
+
+| Opportunités pour notre produit |  
+1/ Proposer des randonnées pour débutants.  
+2/ Regrouper les informations au même endroit.  
+3/ Ajouter des filtres par difficulté, durée et distance.  
+4/ Proposer le téléchargement hors ligne et l'état actualisé des sentiers.  
+5/ Afficher une carte lisible, un itinéraire clair et des consignes de sécurité.  
+
+---
+
+
 ---
 
 # Parcours utilisateur (Gabarit)
