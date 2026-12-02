@@ -31,6 +31,28 @@
 - Expérience personnelle de la pratique de la randonnée et du trail à La Réunion.
 - Hypothèses concernant les habitudes numériques et les attentes des randonneurs sportifs, à valider par une enquête utilisateur.|
 
+# Persona (fait par Romain)
+
+| Rubrique                           | Contenu |
+| ---------------------------------- | ------- |
+
+| Prénom et une phrase qui le résume | Marie debute dans la randonnées, cherche a decouvrire les beau paysage de l'île. |
+
+| Âge, situation, rapport à la randonnée | 65 ans, celibataire, elle vie seule et elle debute dans la randonnées.|
+
+| Appareil et conditions d'usage (où, quand, quel réseau) |Elle utilise sont telephone chez elle et pandant les randonée. |
+
+| Aisance avec le numérique (de 1 à 5) et ce qui le gêne | Aisance avec le numerique : 3/5 n'est pas a laise avec le numerique et elle porte des lunettes car elle a du mal a lire les petit caractaire. |
+
+| Ce qu'il veut faire sur le site ou l'application (3 objectifs) | Elle veut pouvoir consulter les parcours des randonnées, elle veut pouvoir les consulter en etant hors ligne, elle veut connaitre l'etat des sentiers |
+
+| Ce qui le freine ou l'agace aujourd'hui (3 irritants) | Le fait de ne pas trouver les information qu'elle veut l'agace, elle a peur de ne pas poivoir faire des randonnées car elles sont trop dur ou trop dangereux |
+
+| Une citation qu'il pourrait dire | "Profite de la vie car on en a qu'une !" |
+
+| Source de ces informations | le kickoff (personne "agée" et qui n'a pas une tres bonne vue) |
+
+
 # Persona (gabarit)
 
 | Rubrique                           | Contenu |
