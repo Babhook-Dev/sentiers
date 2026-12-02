@@ -33,27 +33,51 @@
 
 # Persona (fait par Romain)
 
-| Rubrique                           | Contenu |
-| ---------------------------------- | ------- |
+| Rubrique | Contenu |
+| -------- | ------- |
 
-| Prénom et une phrase qui le résume | Marie debute dans la randonnées, cherche a decouvrire les beau paysage de l'île. |
+| Prénom et une phrase qui le résume | Marie débute dans la randonnée, cherche à decouvrir les beaux paysages de l'île. |
 
-| Âge, situation, rapport à la randonnée | 65 ans, celibataire, elle vie seule et elle debute dans la randonnées.|
+| Âge, situation, rapport à la randonnée | 65 ans, célibataire, elle vit seule et elle débute dans la randonnée.|
 
-| Appareil et conditions d'usage (où, quand, quel réseau) |Elle utilise sont telephone chez elle et pandant les randonée. |
+| Appareil et conditions d'usage (où, quand, quel réseau) |Elle utilise son téléphone chez elle et pandant les randonnées. |
 
-| Aisance avec le numérique (de 1 à 5) et ce qui le gêne | Aisance avec le numerique : 3/5 n'est pas a laise avec le numerique et elle porte des lunettes car elle a du mal a lire les petit caractaire. |
+| Aisance avec le numérique (de 1 à 5) et ce qui le gêne | Aisance avec le numérique : 3/5 n'est pas à l'aise avec le numérique et porte des lunettes car elle a du mal à lire les petits caractères. |
 
-| Ce qu'il veut faire sur le site ou l'application (3 objectifs) | Elle veut pouvoir consulter les parcours des randonnées, elle veut pouvoir les consulter en etant hors ligne, elle veut connaitre l'etat des sentiers |
+| Ce qu'il veut faire sur le site ou l'application (3 objectifs) | Elle veut pouvoir consulter les parcours des randonnées, elle veut pouvoir les consulter en étant hors ligne, elle veut connaître l'état des sentiers. |
 
-| Ce qui le freine ou l'agace aujourd'hui (3 irritants) | Le fait de ne pas trouver les information qu'elle veut l'agace, elle a peur de ne pas poivoir faire des randonnées car elles sont trop dur ou trop dangereux |
+| Ce qui le freine ou l'agace aujourd'hui (3 irritants) | Le fait de ne pas trouver les information qu'elle veut l'agace, elle a peur de ne pas pouvoir faire des randonnées car elles sont trop durs ou trop dangereuses |
 
 | Une citation qu'il pourrait dire | "Profite de la vie car on en a qu'une !" |
 
-| Source de ces informations | le kickoff (personne "agée" et qui n'a pas une tres bonne vue) |
+| Source de ces informations | le kickoff (personne "agée" et qui n'a pas une très bonne vue) |
 
+# Persona (fait par Muriel)
 
-# Persona (gabarit)
+| Rubrique                           | Contenu                                                           |
+| ---------------------------------- | ----------------------------------------------------------------- |
+| Prénom et une phrase qui le résume | Manon est une des bénévoles les plus impliquées de l'association. |
+
+| Âge, situation, rapport à la randonnée | Manon a 45 ans, elle vit avec sa fille de 10 ans et est passionnée de randonnées. |
+
+| Appareil et conditions d'usage (où, quand, quel réseau) | Elle utilisera le site principalement sur l'ordinateur, dans les locaux de l'association. Elle utilise également l'application occassionnellement sur son téléphone pour ses propres randos (mais sa fille lui apporte son aide) |
+
+| Aisance avec le numérique (de 1 à 5) et ce qui le gêne | 2/5 Manon sait naviguer sur un site et entrer du texte mais cela s'arrête à là. Elle a du mal à comprendre le fonctionnement d'un site. |
+
+| Ce qu'il veut faire sur le site ou l'application (3 objectifs) | Objectif 1 : Elle veut pouvoir inscrire les nouveaux adhérents qui téléphonent l'association de manière facile et rapide.
+Objectif 2 : Elle veut accéder facilement aux informations qu'elle cherche.
+Objectif 3 : Elle veut pouvoir mettre à jour certaines informations facilement.|
+
+| Ce qui le freine ou l'agace aujourd'hui (3 irritants) |
+1 - Elle ne comprend pas les termes spécifiques de l'informatique comme "téléverser".
+2 - Elle ne sait pas où trouver l'information qu'elle cherche et perd beaucoup de temps à les chercher.
+3 - Les questions qu'on lui pose à l'association sont toujours les mêmes. |
+
+| Une citation qu'il pourrait dire | "On a jamais été aussi proche !" |
+
+| Source de ces informations | Kick off |
+
+# Persona (Gabarit)
 
 | Rubrique                           | Contenu |
 | ---------------------------------- | ------- |
