@@ -77,7 +77,7 @@ Trouver une randonnée facile de moins de 3 heures
 ## Conditions de test  
 
 - Appareil : smartphone  
-- Même scénario pour les trois sites  
+- Recherche d'une randonée de difficulté facile, de moins de 3h pres de Saint-Paul  
 
 ## Sites sélectionnés  
 
