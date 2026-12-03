@@ -227,6 +227,3 @@ En tant qu'utilisateur, je veux une organisation claire des sentiers afin de ne 
 
 ---
 
-# Romain
-
----
