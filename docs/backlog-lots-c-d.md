@@ -168,7 +168,62 @@ En tant que visiteur, je veux consulter les modalités d'adhésion afin de savoi
 
 ---
 
-# Muriel
+# Muriel (Lot A)
+
+---
+
+### US010 --- B11
+
+**Titre :** Contacter l'association
+
+En tant qu'utilisateur senior, je veux contacter l'association afin de pouvoir poser mes questions plus facilement.
+
+**Critères d'acceptation**
+
+- Cas normal : Étant donné que j'ouvre la page sur mon navigateur, quand je descends en bas de page, alors les informations de contact sont toujours correctement visibles.
+- Cas limite : Etant donné que j'utilise mon téléphone avec un affichage en plus gros caractère, les informations de contact sont toujours visibles, non coupées et intelligible.
+
+**Estimation :** 2 points\
+**Priorité :** Must\
+**Maquette liée :** À compléter\
+**Assigné à :** À confirmer en équipe
+
+---
+
+### US11 --- B10, B4
+
+**Titre :** Voir les sorties proposées par l'association.
+
+En tant que bénévole, je veux voir les sorties organisées par l'association dès la page d'accueil afin de renseigner efficacement les randonneurs intéressés.
+
+**Critères d'acceptation**
+
+- Cas normal : Étant donné le calendrier des sorties, quand je clique sur une sortie, alors la page de cette sortie et toutes ses informations s'affichent.
+- Cas limite : Etant donné que la sortie est complète, quand je clique sur "s'inscrire", un message indiquant que la sortie est complète s'affiche.
+- Cas limite : Etant donné que des sorties sont complètes, quand je regarde le calendrier, une étiquette "complet" s'affiche sous les sorties correspondantes.
+
+**Estimation :** 3 points\
+**Priorité :** Must\
+**Maquette liée :** À compléter\
+**Assigné à :** À confirmer en équipe
+
+---
+
+### US12 --- B2
+
+**Titre :** Naviguer entre les sentiers
+
+En tant qu'utilisateur, je veux une organisation claire des sentiers afin de ne pas consulter un grandn nombre de pages pour faire mon choix de sentiers.
+
+**Critères d'acceptation**
+
+- Étant donné l'affichage des sentiers, quand je clique sur difficulté, plusieurs options apparaissent tels que facile, moyen, difficile, expert.
+- Cas limite : Etant donné qu'un filtre ne contient aucune page, quand je clique sur ce filtre, un message indiquant "aucun sentier correspondant" s'affiche.
+
+**Estimation :** 3 points\
+**Priorité :** Must\
+**Maquette liée :** À compléter\
+**Assigné à :** À confirmer en équipe
 
 ---
 
