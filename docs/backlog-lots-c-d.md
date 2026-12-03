@@ -225,8 +225,55 @@ En tant qu'utilisateur, je veux une organisation claire des sentiers afin de ne 
 **Maquette liée :** À compléter\
 **Assigné à :** À confirmer en équipe
 
----
 
-# Romain
+# Romain (Lots B)  
 
----
+## Lot B  
+
+### US13 --- B1  
+
+**Titre :** Consulter la liste des sentiers avec photo, difficulté, durée, dénivelé, secteur
+En tant que randonneur, je veux consulter la liste des sentier avec leur photo, difficulté, durée, dénivelé, secteur afin de pouvoir choisir une randonnée adapté .  
+
+**Critères d'acceptation**  
+- Cas normal : Etant donné que des sentiers sont enregistrés, quand j'accede a la liste des sentier, alors chaque sentier affiche une photo, sa difficulté, sa durée, son dénivelé et son secteur.  
+- Cas d'erreur : Etant donné qu'un sentier ne possede pas de photo, quand il apparait dans la lis, alors une image par defaut est affichée.  
+
+**Estimation :** 8 points        
+**Priorité :** Must   
+**Maquette liée :**                               
+**Assigné à :** Romain  
+
+------------------------------------------------------------------------  
+
+### US14 --- B2  
+
+**Titre :** Filtrer par difficulté, durée, secteur, et trier
+En tant que randonneur, je veux filtrer les sentier oar critere afin de pourvoir trouver plus facilement les randonnée qui me corresponde.  
+
+**Critères d'acceptation**  
+- Cas normal : Etant donné que je consulte la liste des sentier, quand je selectionne une difficulté, une durée et un secteur, alors seuls les sentier correspondant a tous les critère selectionnés apparaissent.  
+- Cas D'erreur : Etant donné qu'aucun sentier ne correspond aux filtre selectionnés, quand je les applique, alors un message m'indique qu'aucun resultat n'a ete trouver.  
+
+**Estimation :** 8 points        
+**Priorité :** Must  
+**Maquette liée :**                                
+**Assigné à :** Romain  
+
+------------------------------------------------------------------------  
+
+### US15 --- B3  
+
+**Titre :** Rechercher un sentier par nom
+En tant que randonneur, je veux rechercher un sentier par son nom afin de pourvoir retrouver rapidement un parcours précis.  
+
+**Critères d'acceptation**  
+- Cas normal : Étant donné Etant donné que je suis sur la liste des sentiers, quand je saisis le nom d'un sentier dans la barre de recherche, alors les sentiers correspondant s'affichent.  
+- Cas d'erreur : Etant donné qu'aucun sentier correspondants au nom recherché, quand je valide ma recherche, alors un message m'indique qu'aucun resultat n'a ete trouver.  
+
+**Estimation :** 8 points        
+**Priorité :** Must  
+**Maquette liée :**                                
+**Assigné à :** Romain  
+
+------------------------------------------------------------------------  
