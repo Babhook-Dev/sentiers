@@ -18,7 +18,7 @@ En tant que randonneur, je veux consulter les informations détaillées d'un sen
 **Estimation :** 5 points\
 **Priorité :** Must
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -36,7 +36,7 @@ En tant que randonneur, je veux visualiser le point de départ sur une carte afi
 **Estimation :** 3 points\
 **Priorité :** Should\
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -54,7 +54,7 @@ En tant que randonneur sportif, je veux consulter la météo du jour au point de
 **Estimation :** 5 points\
 **Priorité :** Should
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -72,7 +72,7 @@ En tant que randonneur, je veux connaître l'état du sentier et sa date de mise
 **Estimation :** 3 points\
 **Priorité :** Should
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -90,7 +90,7 @@ En tant que randonneur, je veux consulter hors connexion une fiche déjà ouvert
 **Estimation :** 8 points\
 **Priorité :** Won't
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -110,7 +110,7 @@ En tant que randonneur, je veux enregistrer mes sentiers favoris sur mon apparei
 **Estimation :** 3 points\
 **Priorité :** Could\
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -128,7 +128,7 @@ En tant que randonneur, je veux m'inscrire à une sortie via un formulaire afin 
 **Estimation :** 5 points\
 **Priorité :** Must\
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -148,7 +148,7 @@ En tant que visiteur, je veux consulter les modalités d'adhésion afin de savoi
 **Estimation :** 2 points\
 **Priorité :** Must (à voir avec le client)
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Yochann
 
 ---
 
@@ -170,7 +170,7 @@ En tant qu'utilisateur senior, je veux contacter l'association afin de pouvoir p
 **Estimation :** 2 points\
 **Priorité :** Must\
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Muriel
 
 ---
 
@@ -189,7 +189,25 @@ En tant que bénévole, je veux voir les sorties organisées par l'association d
 **Estimation :** 3 points\
 **Priorité :** Must\
 **Maquette liée :** À compléter\
-**Assigné à :** À confirmer en équipe
+**Assigné à :** Muriel
+
+---
+
+### US010 --- B11
+
+**Titre :** Consulter les actualités
+
+En tant qu'utilisateur, je veux consulter les actualités de l'association afin d'en savoir plus sur les dernières nouvelles de l'association.
+
+**Critères d'acceptation**
+
+- Cas normal : Étant donné la page d'accueil, quand je clique sur le titre d'une actualité, les informations et photos concernant cette actualité s'affiche.
+- Cas limite : Etant donné une page d'actualité, quand l'actualité ne comporte pas de photos, la page de l'actualité indique "Pas de photos disponibles".
+
+**Estimation :** 2 points\
+**Priorité :** Should\
+**Maquette liée :** À compléter\
+**Assigné à :** Muriel
 
 ---
 
