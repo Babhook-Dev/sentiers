@@ -15,9 +15,9 @@
 
 | Objectif     | Critère mesurable                                                                                                   |
 | ------------ | ------------------------------------------------------------------------------------------------------------------- |
-| [Objectif 1] | Permettre de s'inscrire à une sorties organisées par l'association en moins de 15 minutes sur téléphone             |
-| [Objectif 2] | Avoir toutes les informations necessaires à l'organisation de sa randonnée dans les meilleures conditions en 1 page |
-| [Objectif 3] | trouver une randonnée adaptée à ses besoins grâce aux filtres en moins de 5 minutes                                 |
+| [Objectif 1] | Avoir toutes les informations necessaires à l'organisation de sa randonnée dans les meilleures conditions en 1 page             |
+| [Objectif 2] | Permettre de s'inscrire à une sorties organisées par l'association en moins de 15 minutes sur téléphone           | 
+| [Objectif 3] | Trouver une randonnée adaptée à ses besoins grâce aux filtres en moins de 5 minutes                                 |
 
 ## 3. Utilisateurs
 
