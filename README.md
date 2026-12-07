@@ -1,4 +1,3 @@
-
 # Sentiers
 
 Sentiers est un projet de développement d'un site vitrine et d'une application web pour une association de randonnée à La Réunion.
@@ -37,7 +36,7 @@ code .
 
 ### Membres de l'équipe
 
-- Muriel GOVINDARETTY
+- **Muriel GOVINDARETTY** | Apprentie développeuse 💻 | Polyglotte en devenir 🌐
 - **Romain AMOILEOLE** | Apprenti développeur 💻 | Cycliste amateur 🚴
 - Yochann FAVRE PETIT MERMET
 
