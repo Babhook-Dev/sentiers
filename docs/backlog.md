@@ -5,12 +5,12 @@
 ### US01 --- B1
 
 **Titre :** Consulter la liste des sentiers avec photo, difficulté, durée, dénivelé, secteur
-En tant que randonneur, je veux consulter la liste des sentier avec leur photo, difficulté, durée, dénivelé, secteur afin de pouvoir choisir une randonnée adapté .
+En tant que randonneur, je veux consulter la liste des sentiers avec leurs photos, difficulté, durée, dénivelé, secteur afin de pouvoir choisir une randonnée adaptée.
 
 **Critères d'acceptation**
 
-- Cas normal : Etant donné que des sentiers sont enregistrés, quand j'accede a la liste des sentier, alors chaque sentier affiche une photo, sa difficulté, sa durée, son dénivelé et son secteur.
-- Cas d'erreur : Etant donné qu'un sentier ne possede pas de photo, quand il apparait dans la liste, alors une image par defaut est affichée.
+- Cas normal : Etant donné que des sentiers sont enregistrés, quand j'accéde à la liste des sentiers, alors chaque sentier affiche une photo, sa difficulté, sa durée, son dénivelé et son secteur.
+- Cas d'erreur : Etant donné qu'un sentier ne posséde pas de photos, quand il apparaît dans la liste, alors une image par défaut est affichée.
 
 **Estimation :** 2 points  
 **Priorité :** Must  
@@ -28,7 +28,7 @@ En tant que randonneur, je veux consulter les informations détaillées d'un sen
 **Critères d'acceptation**
 
 - Cas normal : Étant donné un sentier référencé, quand je consulte sa fiche, alors sa description, ses étapes, les équipements, les accès et la galerie s'affichent.
-- Cas d'erreur ou limite : Étant donné un sentier sans photo, quand je consulte sa fiche, alors une mention « Photos indisponibles » apparaît et les autres informations restent accessibles.
+- Cas d'erreur ou limite : Étant donné un sentier sans photo, quand je consulte sa fiche, alors une mention « Photo indisponible » apparaît et les autres informations restent accessibles.
 
 **Estimation :** 5 points\
 **Priorité :** Must
@@ -40,12 +40,12 @@ En tant que randonneur, je veux consulter les informations détaillées d'un sen
 ### US03 --- B2
 
 **Titre :** Filtrer par difficulté, durée, secteur, et trier
-En tant que randonneur, je veux filtrer les sentier par critere afin de pouvoir trouver plus facilement les randonnée qui me corresponde.
+En tant que randonneur, je veux filtrer les sentiers par critère afin de pouvoir trouver plus facilement les randonnées qui me correspondent.
 
 **Critères d'acceptation**
 
-- Cas normal : Etant donné que je consulte la liste des sentier, quand je selectionne une difficulté, une durée et un secteur, alors seuls les sentier correspondant a tous les critère selectionnés apparaissent.
-- Cas D'erreur : Etant donné qu'aucun sentier ne correspond aux filtre selectionnés, quand je les applique, alors un message m'indique qu'aucun resultat n'a ete trouver.
+- Cas normal : Etant donné que je consulte la liste des sentiers, quand je sélectionne une difficulté, une durée et un secteur, alors seuls les sentiers correspondants à tous les critères selectionnés apparaissent.
+- Cas d'erreur : Etant donné qu'aucun sentier ne correspond aux filtres selectionnés, quand je les applique, alors un message m'indique qu'aucun resultat n'a été trouvé.
 
 **Estimation :** 3 points  
 **Priorité :** Must  
@@ -132,7 +132,7 @@ En tant qu'utilisateur, je veux consulter les actualités de l'association afin 
 
 **Titre :** Voir les sorties proposées par l'association.
 
-En tant que bénévole, je veux voir les sorties organisées par l'association dès la page d'accueil dans un calendrier afin de renseigner efficacement les randonneurs intéressés.
+En tant que bénévole, je veux voir les sorties organisées par l'association dès la page d'accueil afin de renseigner efficacement les randonneurs intéressés.
 
 **Critères d'acceptation**
 
@@ -154,8 +154,8 @@ En tant que randonneur, je veux rechercher un sentier par son nom afin de pouvoi
 
 **Critères d'acceptation**
 
-- Cas normal : Étant donné Etant donné que je suis sur la liste des sentiers, quand je saisis le nom d'un sentier dans la barre de recherche, alors les sentiers correspondant s'affichent.
-- Cas d'erreur : Etant donné qu'aucun sentier correspondants au nom recherché, quand je valide ma recherche, alors un message m'indique qu'aucun resultat n'a ete trouver.
+- Cas normal : Étant donné que je suis sur la liste des sentiers, quand je saisis le nom d'un sentier dans la barre de recherche, alors les sentiers correspondants s'affichent.
+- Cas d'erreur : Etant donné qu'aucun sentier correspond au nom recherché, quand je valide ma recherche, alors un message m'indique qu'aucun résultat n'a été trouvé.
 
 **Estimation :** 1 points  
 **Priorité :** Must  
@@ -168,7 +168,7 @@ En tant que randonneur, je veux rechercher un sentier par son nom afin de pouvoi
 
 **Titre :** Vérifier l'état du sentier
 
-En tant que randonneur, je veux connaître l'état du sentier et sa date de mise à jour afin de éviter un déplacement vers un sentier fermé ou déconseillé.
+En tant que randonneur, je veux connaître l'état du sentier et sa date de mise à jour afin d'éviter un déplacement vers un sentier fermé ou déconseillé.
 
 **Critères d'acceptation**
 
@@ -186,7 +186,7 @@ En tant que randonneur, je veux connaître l'état du sentier et sa date de mise
 
 **Titre :** Consulter la météo du jour
 
-En tant que randonneur sportif, je veux consulter la météo du jour au point de départ afin de adapter mon équipement aux conditions.
+En tant que randonneur sportif, je veux consulter la météo du jour au point de départ afin d'adapter mon équipement aux conditions.
 
 **Critères d'acceptation**
 
@@ -240,11 +240,11 @@ En tant que randonneur, je veux enregistrer mes sentiers favoris sur mon apparei
 
 **Titre :** Consulter une fiche hors connexion
 
-En tant que randonneur, je veux consulter hors connexion une fiche déjà ouverte et enregistrée sur mon appareil afin de retrouver les informations en randonnée sans réseau.
+En tant que randonneur, je veux consulter hors connexion une fiche sur mon appareil afin de retrouver les informations en randonnée sans réseau.
 
 **Critères d'acceptation**
 
-- Cas normal : Étant donné une fiche précédemment ouverte et disponible localement, quand je la consulte sans connexion, alors les informations enregistrées s'affichent.
+- Cas normal : Étant donné une fiche précédemmentdéjà ouverte et enregistrée sur mon appareil, quand je la consulte sans connexion, alors les informations enregistrées s'affichent.
 - Cas d'erreur ou limite : Étant donné une fiche non enregistrée, quand je tente de la consulter hors connexion, alors un message indique qu'elle est indisponible.
 
 **Estimation :** 8 points\
