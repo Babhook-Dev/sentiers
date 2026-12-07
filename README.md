@@ -38,7 +38,7 @@ code .
 ### Membres de l'équipe
 
 - Muriel GOVINDARETTY
-- Romain AMOILEOLE
+- **Romain AMOILEOLE** | Apprenti développeur 💻 | Cycliste amateur 🚴
 - Yochann FAVRE PETIT MERMET
 
 ### Rôles tournants
