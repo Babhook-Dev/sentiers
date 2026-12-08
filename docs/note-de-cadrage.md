@@ -15,9 +15,9 @@
 
 | Objectif     | Critère mesurable                                                                                                   |
 | ------------ | ------------------------------------------------------------------------------------------------------------------- |
-| [Objectif 1] | Avoir toutes les informations necessaires à l'organisation de sa randonnée dans les meilleures conditions en 1 page             |
-| [Objectif 2] | Permettre de s'inscrire à une sorties organisées par l'association en moins de 15 minutes sur téléphone           | 
-| [Objectif 3] | Trouver une randonnée adaptée à ses besoins grâce aux filtres en moins de 5 minutes                                 |
+| Objectif 1 | Avoir toutes les informations necessaires à l'organisation de sa randonnée dans les meilleures conditions en 1 page             |
+| Objectif 2 | Permettre de s'inscrire à une sorties organisées par l'association en moins de 15 minutes sur téléphone           | 
+| Objectif 3 | Trouver une randonnée adaptée à ses besoins grâce aux filtres en moins de 5 minutes                                 |
 
 ## 3. Utilisateurs
 
@@ -41,19 +41,20 @@
 
 | Domaine        | Contrainte retenue                     |
 | -------------- | -------------------------------------- |
-| Délais         | [Date de livraison / durée]            |
-| Technique      | [Technologies et contraintes imposées] |
-| Accessibilité  | [Exigences retenues]                   |
-| RGPD           | [Protection des données personnelles]  |
-| Éco-conception | [Mesures retenues]                     |
+| Délais         | V1 mise en ligne mi-janvier, application complète le 01/03/2027         |
+| Technique      | Mobile d'abord ; Optimisé réseau faible ; choix techniques proposés : HTML5, CSS3, JavaScript moderne, framework front (React, Vite, Vue), Wordpress, Hébergement statique gratuit |
+| Accessibilité  | Niveau AA du RGAA sur les pages principales                  |
+| RGPD           | Formulaire d'inscription = données personnelles ; consentement, finalité, durée de conservation, mentions légales  |
+| Éco-conception | Pages légères (moins de 1Mo par page, images optimisées)                    |
+| Charte graphique | Logo existant, charte à proposer                  |
 
 ## 6. Risques et parades
 
 | Risque     | Parade (action préventive ou corrective) |
 | ---------- | ---------------------------------------- |
-| [Risque 1] | [Action]                                 |
-| [Risque 2] | [Action]                                 |
-| [Risque 3] | [Action]                                 |
+| Données incorrectes | Validation des saisies                                 |
+| Vols de données | Pas d'injection de code dans les pages                                 |
+| Exploitation des failles de sécurité | Dépendances à jour                                 |
 
 ## 7. Organisation
 
