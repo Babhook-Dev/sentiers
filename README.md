@@ -38,7 +38,7 @@ code .
 
 - **Muriel GOVINDARETTY** | Apprentie développeuse 💻 | Polyglotte en devenir 🌐
 - **Romain AMOILEOLE** | Apprenti développeur 💻 | Cycliste amateur 🚴
-- Yochann FAVRE PETIT MERMET
+- **Yochann FAVRE PETIT MERMET** | Apprenti développeur 💻 | Passionné par les nouvelles technologies 🚀 | [Mon GitHub](https://github.com/YFPM)
 
 ### Rôles tournants
 
