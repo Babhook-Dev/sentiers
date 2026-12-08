@@ -9,7 +9,7 @@
 
 **Commanditaire :** [Nom de l’association] / Josiane NATHALIE, secrétaire de l'association
 
-**Contexte et problématique :** Vous êtes une association de randonnée souhaitant renouveler son site internet et avoir une application web pour vos adhérents et non-adhérents recensant les sentiers de la Réunion et les actualités de l'association.
+**Contexte et problématique :** Vous êtes une association de randonnée souhaitant renouveler son site internet et avoir une application web, pour vos adhérents et non-adhérents, recensant les sentiers de la Réunion et les actualités de l'association.
 
 ## 2. Objectifs
 
@@ -31,11 +31,11 @@
 
 **Inclus :**
 
-- Indispensable : Liste sentier / Fiche détaillée / Fitres / Contact / Formulaire inscription aux sorties / Calendrier / Recherche nom sentier /
-- Important : Actualité / Etat des sentiers / Meteo / Localisation point de départ /
-- Souhaitable : Favori
+- Indispensable : Liste des sentiers / Fiches détaillées des sentiers / Filtres / Coordonnées de l'association / Formulaire d'inscription aux sorties / Calendrier / Recherche d'après nom du sentier /
+- Important : Actualités de l'association / Etat des sentiers / Météo / Localisation du point de départ /
+- Souhaitable : Favoris
 
-**Exclus :** cartes hors connexion
+**Exclus :** Cartes accessibles hors connexion
 
 ## 5. Contraintes
 
@@ -57,45 +57,40 @@
 
 ## 7. Organisation
 
-| Membre                     | Lot(s) | Rôle du sprint     |
+| Membre                     | Lot(s) | Rôle du sprint 0     |
 | -------------------------- | ------ | ------------------ |
 | Muriel GOVINDARETTY        | A      | Scrum Master       |
 | Romain AMOILEOLE           | B      | Référent livraison |
 | Yochann FAVRE PETIT MERMET | C et D | Référent qualité   |
 
 **Rituels :** Daily : lundi à 8h / mardi à jeudi à 15h45 / vendredi à 11h  
-**Outils :** GitHub, VS Code, trello, whatsapp  
+**Outils :** GitHub, VS Code, Trello, Whatsapp  
 **Fonctionnement :** Répartition des tâches, relecture et validation
 
 ## 8. Planning
 
-| Jalon | Date   | Livrable attendu |
+| Jalon | Date de livraison  | Livrable attendu |
 | ----- | ------ | ---------------- |
-| J1    | [Date] | [Livrable]       |
-| J2    | [Date] | [Livrable]       |
-| J3    | [Date] | [Livrable]       |
-| J4    | [Date] | [Livrable]       |
-| J5    | [Date] | [Livrable]       |
-| J6    | [Date] | [Livrable]       |
-| J7    | [Date] | [Livrable]       |
-| J8    | [Date] | [Livrable]       |
+| J1    | 10/12/2026 | Compte rendu du kick-off, note de cadrage, personas, backlog priorisé et estimé, planning des jalons, dépôt et tableau en place |
+| J2    | [Date] | Arborescence, zonings et wireframes mobile et ordinateur, charte graphique, système de design, maquettes, prototype cliquable, note de conformité (accessibilité, RGPD, éco-conception)       |
+| J3    | [Date] | Site statique adaptatif, conforme aux maquettes, publié sur un hébergement de test, README      |
+| J4    | [Date] | Site vitrine WordPress (thème enfant ou thème de blocs personnalisé), contenus, mentions légales, sauvegarde, audit SEO et performance, guide d'utilisation pour le client       |
+| J5    | [Date] | Liste générée depuis les données, filtres, recherche, tri, menu mobile, formulaire validé, favoris     |
+| J6    | [Date] | Données chargées par requête asynchrone, météo, carte, gestion des erreurs et de l'attente    |
+| J7    | [Date] | Application monopage : composants, routage, état, appels d'API      |
+| J8    | [Date] | Plan de tests, tests automatisés, rapport d'audit (sécurité, accessibilité, performance), cahier de recette rempli, PV de recette, note de version, documentation, soutenance de 20 min      |
 
 ## 9. Charge de travail
 
 | Lot                             | Must | Should | Could | Won’t\* | Total retenu |
 | ------------------------------- | ---: | -----: | ----: | ------: | -----------: |
-| A — Accueil et navigation       |    — |      — |     — |       — |            — |
-| B — Liste et filtres            |    — |      — |     — |       — |            — |
-| C — Fiche, carte et météo       |    — |      — |     — |       — |            — |
-| D — Sorties, favoris et contact |    — |      — |     — |       — |            — |
-| **Total (points)**              |    — |      — |     — |       — |            — |
+| A — Accueil et navigation       |    2 |      1 |     — |       — |            3 |
+| B — Liste et filtres            |    3 |      — |     — |       — |            3 |
+| C — Fiche, carte et météo ; Sorties, favoris et contact       |   3  |      3 |     1 |       1 |            7 |
+| **Total (points)**              |    8 |      4 |     1 |       1 |            13 |
 
-_Won’t : charge estimée des fonctionnalités exclues, non comptée dans le total retenu. Indiquer « non estimé » si nécessaire._
-
-**Charge totale du backlog :** [X points, y compris les éléments exclus s’ils sont estimés.]  
-**Charge retenue pour cette version :** [X points.]  
-**Part des Must :** [Points Must / total retenu × 100] %.
+**Charge totale du backlog :** 14 points  
+**Charge retenue pour cette version :** 13 points 
+**Part des Must :** [8 / 13 × 100] = 62%.
 
 ---
-
-<!-- Avant livraison : vérifier que le client comprend tout sans vocabulaire technique, que chaque objectif est mesurable, que les neuf rubriques sont complètes et que la note tient sur deux pages. Supprimer les indications entre crochets après rédaction. -->
