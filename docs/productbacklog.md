@@ -122,7 +122,7 @@ En tant qu'utilisateur, je veux consulter les actualités de l'association afin 
 - Cas limite : Etant donné une page d'actualité, quand l'actualité ne comporte pas de photos, la page de l'actualité indique "Pas de photos disponibles".
 
 **Estimation :** 2 points\
-**Priorité :** Should\
+**Priorité :** Must
 **Maquette liée :** À compléter\
 **Assigné à :** Muriel
 
